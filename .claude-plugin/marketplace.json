@@ -5,14 +5,14 @@
     "name": "Noru",
     "email": "support@noru.tech"
   },
-  "description": "Claude Code and Codex plugin that guides SOC 2, ISO 27001 and other framework work through Noru's MCP server. For Noru customers.",
+  "description": "Guides SOC 2, ISO 27001 and other framework work in Noru. Its MCP server can also delete records, email people, publish and change access, only after you confirm.",
   "plugins": [
     {
       "name": "compliance-assistant",
       "displayName": "Noru Compliance Assistant",
       "source": "./plugins/compliance-assistant",
-      "description": "Claude Code and Codex plugin that guides SOC 2, ISO 27001 and other framework work through Noru's MCP server. For Noru customers.",
-      "version": "0.2.2",
+      "description": "Guides SOC 2, ISO 27001 and other framework work in Noru. Its MCP server can also delete records, email people, publish and change access, only after you confirm.",
+      "version": "0.2.3",
       "license": "MIT",
       "category": "compliance",
       "tags": [
@@ -39,6 +39,6 @@
     }
   ],
   "metadata": {
-    "description": "Claude Code and Codex plugin that guides SOC 2, ISO 27001 and other framework work through Noru's MCP server. For Noru customers."
+    "description": "Guides SOC 2, ISO 27001 and other framework work in Noru. Its MCP server can also delete records, email people, publish and change access, only after you confirm."
   }
 }

@@ -1,8 +1,8 @@
 {
   "name": "compliance-assistant",
   "displayName": "Noru Compliance Assistant",
-  "version": "0.2.2",
-  "description": "Claude Code and Codex plugin that guides SOC 2, ISO 27001 and other framework work through Noru's MCP server. For Noru customers.",
+  "version": "0.2.3",
+  "description": "Guides SOC 2, ISO 27001 and other framework work in Noru. Its MCP server can also delete records, email people, publish and change access, only after you confirm.",
   "author": {
     "name": "Noru",
     "email": "support@noru.tech"

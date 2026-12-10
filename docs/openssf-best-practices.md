@@ -39,7 +39,7 @@ the remaining Unmet criteria are SHOULD or SUGGESTED.
 
 | Criterion | Level | Answer | Evidence and justification |
 | --- | --- | --- | --- |
-| `description_good` | MUST | Met | The README's first line: "Claude Code and Codex plugin that guides SOC 2, ISO 27001 and other framework work through Noru's MCP server. For Noru customers." <https://github.com/noru-tech/compliance-assistant#readme> |
+| `description_good` | MUST | Met | The README's first line: "Guides SOC 2, ISO 27001 and other framework work in Noru. Its MCP server can also delete records, email people, publish and change access, only after you confirm." <https://github.com/noru-tech/compliance-assistant#readme> |
 | `interact` | MUST | Met | Obtain: [install commands](https://github.com/noru-tech/compliance-assistant/blob/main/README.md#which-ai-clients-does-it-work-with). Feedback: [issue forms](https://github.com/noru-tech/compliance-assistant/issues/new/choose). Contribute: [CONTRIBUTING.md](https://github.com/noru-tech/compliance-assistant/blob/main/CONTRIBUTING.md). |
 | `contribution` | MUST | Met | Pull requests from a focused branch, with the checks to run first: <https://github.com/noru-tech/compliance-assistant/blob/main/CONTRIBUTING.md#pull-requests> |
 | `contribution_requirements` | SHOULD | Met | Ground rules (stdlib only, no secrets, placeholders, least-privilege scopes, changelog) and required checks: <https://github.com/noru-tech/compliance-assistant/blob/main/CONTRIBUTING.md#ground-rules> |

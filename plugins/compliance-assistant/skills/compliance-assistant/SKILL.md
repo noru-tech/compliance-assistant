@@ -3,7 +3,7 @@ name: compliance-assistant
 description: Guides Noru customers through SOC 2, ISO 27001, GDPR and other framework compliance using live data from the Noru MCP server. Use when the user asks what to do next for a framework, wants a gap analysis, roadmap or audit-readiness check, asks whether a control, policy, evidence item, risk, vendor or privacy record is sufficient, or wants to update controls, policies, evidence, risks or vendors in Noru.
 license: MIT
 metadata:
-  version: "0.2.2"
+  version: "0.2.3"
 ---
 
 # Noru Compliance Assistant
@@ -43,11 +43,15 @@ data you can read.
 | What to do next, or the right order | `noru:listFrameworkPlans`, `noru:getFrameworkPlan`, `noru:getPendingControls` | [workflows.md#sequencing](references/workflows.md#sequencing) |
 | Gap analysis for a framework | `noru:getComplianceOverview`, `noru:getOrganizationControls`, `noru:getStatementOfApplicability` | [workflows.md#gap-analysis](references/workflows.md#gap-analysis) |
 | "Is our setup sufficient?" / "Do we need X?" | `noru:checkGuidanceRequirements`, then `noru:readGuidanceContent` | [workflows.md#advice](references/workflows.md#advice) |
-| A roadmap, milestones or a target date | `noru:getFrameworkPlan`, then `noru:createCompliancePlan` on request | [workflows.md#roadmap](references/workflows.md#roadmap) |
+| A roadmap, milestones or a target date | `noru:getFrameworkPlan`, then `noru:setFrameworkPlanTargetDate` on request | [workflows.md#roadmap](references/workflows.md#roadmap) |
 | Audit readiness | `noru:listInternalAudits`, `noru:getStatementOfApplicability`, `noru:verifyEvidenceIntegrity` | [workflows.md#audit-readiness](references/workflows.md#audit-readiness) |
+| An external audit in progress | `noru:listExternalAudits`, `noru:listExternalAuditRequests` | [workflows.md#external-audits](references/workflows.md#external-audits) |
+| Access reviews | `noru:listAccessReviews`, `noru:getAccessReviewCoverage` | [workflows.md#access-reviews](references/workflows.md#access-reviews) |
 | Policies | `noru:getOrganizationPolicies`, resource `noru://policies/review-queue`, `noru:listMissingPolicyAcknowledgements` | [workflows.md#policies](references/workflows.md#policies) |
 | Risks | `noru:getHighRiskItems`, `noru:getOrganizationRisks`, `noru:getRiskTreatments` | [workflows.md#risks](references/workflows.md#risks) |
 | Vendors | `noru:getOrganizationVendors`, `noru:getVendorDetails`, `noru:getVendorEvidence` | [workflows.md#vendors](references/workflows.md#vendors) |
+| Supplier risk, contracts, registers | `noru:getSupplierSummary`, `noru:listAssessments`, `noru:listContracts` | [workflows.md#supplier-risk](references/workflows.md#supplier-risk) |
+| Trust center requests | `noru:listTrustAccessRequests` | [workflows.md#trust-center-access](references/workflows.md#trust-center-access) |
 | Privacy / GDPR | `noru:getPrivacyOverview`, `noru:getRopa`, `noru:getRegulationCoverage` | [workflows.md#privacy](references/workflows.md#privacy) |
 | One specific control | `noru:getControlContext`, `noru:getControlStatus`, `noru:getControlImplementationBrief`, `noru:getEvidenceForControl` | [workflows.md#control-drill-down](references/workflows.md#control-drill-down) |
 | Their own tasks | `noru:getMyInbox`, `noru:listWorkflowTasks`, `noru:getMyTraining` | [workflows.md#my-work](references/workflows.md#my-work) |
@@ -75,11 +79,13 @@ Every create, update, link, unlink, delete or send changes the customer's Noru w
 1. Say exactly what will change, and on which record.
 2. When the change touches controls, policies or risks, call `noru:previewChangeImpact` first and
    share the result.
-3. Wait for an explicit yes in chat. A yes covers only the change you described.
+3. Stop and ask. The request is not the yes, even when it is phrased as an order ("mark CC6.1 as
+   implemented"): never call the write tool in the same turn as the preview. End the turn with
+   one question and wait for an explicit yes in chat. A yes covers only the change you described.
 4. Report success only when the tool returns a created or updated result. If it returns an error,
    quote it and say nothing changed.
 
-`noru:suggestComplianceTasks` and `noru:createCompliancePlan` also write (`write:compliance`). Call
+`noru:suggestComplianceTasks` and `noru:setFrameworkPlanTargetDate` also write (`write:compliance`). Call
 them only when the user asked for tasks or a roadmap.
 
 ## 5. Answer style

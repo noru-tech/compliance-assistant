@@ -6,10 +6,27 @@ All notable changes to this project are documented here. The format is based on
 
 ## [Unreleased]
 
+## [0.2.3] - 2026-12-10
+
+### Changed
+
+- The README, a new `plugins/compliance-assistant/README.md` and every manifest description now say
+  in plain words what the bundled `noru` server's tools can do beyond reading: delete, send,
+  publish or share, and change access. No tool makes payments. Requested by the Anthropic
+  directory review.
+- The roadmap workflow points at `setFrameworkPlanTargetDate`, the Codex listing moves to Business &
+  Operations, and the skill never calls a write tool in the turn that previews it.
+
 ## [0.2.2] - 2026-11-20
 
 ### Changed
 
+- New plugin icons: the Noru signum in white with padding on the brand dark `#111B1C`, instead of
+  the tightly cropped black-on-white favicon. `logo.png` is 1024 px and `composer-icon.png` is
+  256 px. The source is `packaging/brand/signum-dark.svg`, with a size preview in
+  `docs/icon-preview.png`.
+- `server.json` (MCP Registry) lists the server icon, `https://noru.tech/brand/noru-mcp-icon-512.png`,
+  the same one the Noru MCP server now advertises in its `serverInfo`.
 - Codex `onboardingSkill` moved from `interface` to `extensions.com.openai`, where the OpenAI plugin
   directory reads it.
 
@@ -18,6 +35,13 @@ All notable changes to this project are documented here. The format is based on
 - OpenAI review data in `.codex-plugin/plugin.json` (`extensions.com.openai.review`): 5 positive and
   3 negative test cases, mirroring the eval suite, plus a commerce declaration and release notes.
   The plugin portal imports these from the ZIP.
+- `references/tools.md` regenerated from the Noru source: 383 tools in 22 toolsets (was 222). New:
+  `tprm` (supplier risk: contracts, services, assessments, verdicts, findings, registers),
+  `external-audits`, `access-reviews`, `trust-access` and `tickets`. The scope bundles and README
+  table cover the new scopes, and `workflows.md` adds sections for external audits, access reviews,
+  supplier risk, trust center access and tickets.
+- `scripts/refresh-tools-reference.ts`: regenerates `tools.md` and the toolset table from a Noru
+  checkout, using the server's own scope and toolset resolvers.
 - `scripts/check_repo.py` checks the onboarding skill's location, that there are exactly 5 positive
   and 3 negative review cases, that every tool a case names is a real Noru tool, and that no
   credentials are in the package.
