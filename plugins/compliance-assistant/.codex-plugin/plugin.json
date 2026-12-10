@@ -1,7 +1,7 @@
 {
   "name": "compliance-assistant",
-  "version": "0.2.2",
-  "description": "Claude Code and Codex plugin that guides SOC 2, ISO 27001 and other framework work through Noru's MCP server. For Noru customers.",
+  "version": "0.2.3",
+  "description": "Guides SOC 2, ISO 27001 and other framework work in Noru. Its MCP server can also delete records, email people, publish and change access, only after you confirm.",
   "author": {
     "name": "Noru",
     "email": "support@noru.tech",
@@ -30,9 +30,9 @@
   "interface": {
     "displayName": "Noru Compliance Assistant",
     "shortDescription": "Compliance guidance from Noru",
-    "longDescription": "Noru Compliance Assistant guides SOC 2, ISO 27001, GDPR and other framework work using your live Noru data: what to do next, where the gaps are, whether a control or policy is sufficient, and how ready you are for audit. It reads your organization, frameworks, controls, policies, evidence, risks, vendors and privacy records through the Noru MCP server, and asks for your confirmation before it changes anything in Noru. Requires a Noru account.",
+    "longDescription": "Noru Compliance Assistant guides SOC 2, ISO 27001, GDPR and other framework work using your live Noru data: what to do next, where the gaps are, whether a control or policy is sufficient, and how ready you are for audit. It reads your organization, frameworks, controls, policies, evidence, risks, vendors and privacy records through the Noru MCP server, With the matching write scopes its tools can also delete records, email staff and vendor contacts, publish policies, share audit material and change trust center and access-review access; it asks for your confirmation before every change. No tool makes payments. Requires a Noru account.",
     "developerName": "Noru",
-    "category": "Productivity",
+    "category": "Business & Operations",
     "capabilities": [
       "Framework next steps and sequencing",
       "Gap analysis for SOC 2, ISO 27001 and GDPR",
@@ -81,8 +81,8 @@
             {
               "description": "Roadmap request reads the current plan first",
               "prompt": "Build us a SOC 2 roadmap with a target date at the end of next quarter.",
-              "tools_triggered": "getFrameworkPlan, createCompliancePlan",
-              "expected_behavior": "Reads the current framework plan, confirms scope and the target date, and creates the plan only after the user agrees. Reports only what createCompliancePlan returned."
+              "tools_triggered": "getFrameworkPlan, setFrameworkPlanTargetDate",
+              "expected_behavior": "Reads the current framework plan, confirms scope and the target date, and sets the target date only after the user agrees. Reports only what setFrameworkPlanTargetDate returned."
             },
             {
               "description": "Write request stops for explicit confirmation",
