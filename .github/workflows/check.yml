@@ -34,7 +34,7 @@ jobs:
     timeout-minutes: 5
     env:
       # Pinned so a validator release cannot change the result of an unchanged pull request.
-      CLAUDE_CODE_VERSION: 2.1.332
+      CLAUDE_CODE_VERSION: 2.1.341
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:

@@ -35,10 +35,10 @@ jobs:
     permissions:
       contents: read
     env:
-      MCP_PUBLISHER_VERSION: "1.8.21"
-      # sha256 of mcp-publisher_linux_amd64.tar.gz from registry_1.8.21_checksums.txt (release v1.8.21,
-      # tag commit 7e39f2d4fc2c67cf5295fe3ae04fe23d52e85c99).
-      MCP_PUBLISHER_SHA256: ca2e5b24e8fc2718be4bb58ab086b39b7d60c79840c24b2057bc3f36d6ab2a59
+      MCP_PUBLISHER_VERSION: "1.8.24"
+      # sha256 of mcp-publisher_linux_amd64.tar.gz from registry_1.8.24_checksums.txt (release v1.8.24,
+      # tag commit f61d6433c0266b4730f7c51175b927deb6331c7f).
+      MCP_PUBLISHER_SHA256: 6755b59d59dd0504b130b5d77bbbd7f21ba00f403d6cad035d478b64548a5bad
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
