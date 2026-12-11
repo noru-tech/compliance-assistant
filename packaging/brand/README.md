@@ -9,6 +9,7 @@ files in the plugin from unverified organizations. To regenerate the PNGs:
 
 ```bash
 bunx --bun @resvg/resvg-js-cli --fit-width 1024 packaging/brand/signum-dark.svg plugins/compliance-assistant/assets/logo.png
+cp plugins/compliance-assistant/assets/logo.png plugins/compliance-assistant/.claude-plugin/icon.png
 bunx --bun @resvg/resvg-js-cli --fit-width 256 packaging/brand/signum-dark.svg plugins/compliance-assistant/assets/composer-icon.png
 ```
 
