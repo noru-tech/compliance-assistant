@@ -6,7 +6,13 @@ and how ready you are for an audit. It is for teams that already use Noru and ne
 
 The plugin has two skills. `compliance-assistant` answers compliance questions from your Noru data
 and proposes changes. `noru-setup` checks the connection, the granted scopes and the active
-toolsets. After installing, sign in to the bundled `noru` server: run `/mcp` in Claude Code and
+toolsets. Install it in Claude Code with:
+
+```text
+/plugin install compliance-assistant --marketplace noru-tech/compliance-assistant
+```
+
+After installing, sign in to the bundled `noru` server: run `/mcp` in Claude Code and
 choose **Authenticate**, or run `codex mcp login noru` in Codex.
 
 ## What the Noru server's tools can do

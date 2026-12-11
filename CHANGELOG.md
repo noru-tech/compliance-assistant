@@ -6,6 +6,12 @@ All notable changes to this project are documented here. The format is based on
 
 ## [Unreleased]
 
+### Changed
+
+- The Claude plugin icon is now at `.claude-plugin/icon.png`, where the Claude plugin directory
+  expects it (`ICON_PLACED_ELSEWHERE`). It is a copy of `assets/logo.png`, which Codex and Cursor
+  still use.
+
 ## [0.2.3] - 2026-12-10
 
 ### Changed

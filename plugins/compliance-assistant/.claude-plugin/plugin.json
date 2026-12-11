@@ -26,7 +26,7 @@
     "vendor-risk",
     "mcp"
   ],
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://github.com/noru-tech/compliance-assistant#readme",
   "supportUrl": "https://github.com/noru-tech/compliance-assistant/issues",
   "privacyPolicyUrl": "https://noru.tech/privacy-policy",
