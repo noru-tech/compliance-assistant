@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./docs/assets/compliance-assistant-logo.png" alt="compliance-assistant logo" width="480">
+</p>
+
 # compliance-assistant
 
 Guides SOC 2, ISO 27001 and other framework work in Noru. Its MCP server can also delete records, email people, publish and change access, only after you confirm.
