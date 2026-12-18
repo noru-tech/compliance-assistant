@@ -58,7 +58,7 @@ const out: string[] = [
   "",
   `Generated from the Noru source by \`scripts/refresh-tools-reference.ts\`: ${rows.length} tools in`,
   `${TOOLSET_NAMES.length} toolsets. The live list for the current connection comes from`,
-  "`noru:getMcpCapabilities`, which wins over this file. A tool is listed only when the credential has",
+  "`noru:getMcpCapabilities`, which wins over this file. A tool is listed only when your Noru sign-in has",
   "its scope **and** its toolset is active (see [scopes-and-toolsets.md](scopes-and-toolsets.md)).",
   "`tprm` tools appear only for organizations with supplier risk management enabled.",
   "",
