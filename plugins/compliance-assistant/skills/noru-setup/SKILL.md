@@ -3,7 +3,7 @@ name: noru-setup
 description: Connects and checks the Noru MCP server for the compliance assistant. Use when the user is setting up the Noru plugin, when no noru tools are available, when a Noru call fails with 401, 403 or a missing-scope error, when the wrong organization appears, or when the user asks what the Noru connection can do.
 license: MIT
 metadata:
-  version: "0.2.3"
+  version: "0.2.4"
 ---
 
 # Noru setup and connection check
@@ -31,10 +31,9 @@ Try `noru:getMcpCapabilities`.
 | Copilot CLI or Gemini CLI | Run `/mcp auth noru`. |
 | Cursor | Sign in to the `noru` server from Cursor's MCP settings. |
 
-Headless or CI use needs an API key instead of OAuth: the user creates a Noru API key in Noru →
-Developer settings and adds it to their **private** client config as
-`Authorization: Bearer <NORU_API_KEY>`. The client guides in the plugin repository show the exact
-config for each client.
+This plugin signs in with OAuth only. It never reads keys, tokens or config files from the user's
+machine. For headless or CI use without this plugin, point the user to the client guides in the
+plugin repository; do not set up keys yourself.
 
 After sign-in, call `noru:getMcpCapabilities` again.
 

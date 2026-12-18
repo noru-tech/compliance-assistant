@@ -4,13 +4,21 @@ All notable changes to this project are documented here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [0.2.4] - 2026-12-18
 
 ### Changed
 
 - The Claude plugin icon is now at `.claude-plugin/icon.png`, where the Claude plugin directory
   expects it (`ICON_PLACED_ELSEWHERE`). It is a copy of `assets/logo.png`, which Codex and Cursor
   still use.
+- The skills no longer describe a local API key or `Authorization` header, which the Claude plugin
+  directory read as the plugin taking a credential from the user's machine. `noru-setup` now says the
+  plugin signs in with OAuth only and never reads keys, tokens or config files; headless set-up
+  stays in the client guides. The reference files say "your Noru sign-in" instead of "credential".
+
+### Fixed
+
+- A comma that should have been a full stop in the Codex `longDescription`.
 
 ## [0.2.3] - 2026-12-10
 

@@ -2,12 +2,12 @@
 
 A Noru MCP tool is available only when both of these hold:
 
-1. **Scope**: the OAuth grant or API key includes the tool's scope (see [tools.md](tools.md)).
+1. **Scope**: your Noru sign-in (OAuth grant) includes the tool's scope (see [tools.md](tools.md)).
 2. **Toolset**: the tool's toolset is active on this connection.
 
 Supplier risk (`tprm`) tools also need the organization to have supplier risk management enabled.
 `noru:getMcpCapabilities` reports the granted scopes, the tools listed for this connection, and
-every toolset the credential could use, marked active or inactive.
+every toolset this connection could use, marked active or inactive.
 
 ## Least-privilege bundles
 

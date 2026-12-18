@@ -19,7 +19,7 @@ choose **Authenticate**, or run `codex mcp login noru` in Codex.
 
 The plugin bundles one MCP server, `noru` (`https://api.noru.tech/v1/mcp`, set in `.mcp.json`). It
 has about 380 tools. Most of them read data, but some change things or reach people outside the
-chat. You only get the tools your OAuth grant or API key has the scope for. Write tools need a
+chat. You only get the tools your Noru sign-in has the scope for. Write tools need a
 `write:` scope, and every write tool is marked as such so your client can ask before it runs. In
 plain words, with the matching write scope these tools can:
 

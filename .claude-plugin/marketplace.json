@@ -12,7 +12,7 @@
       "displayName": "Noru Compliance Assistant",
       "source": "./plugins/compliance-assistant",
       "description": "Guides SOC 2, ISO 27001 and other framework work in Noru. Its MCP server can also delete records, email people, publish and change access, only after you confirm.",
-      "version": "0.2.3",
+      "version": "0.2.4",
       "license": "MIT",
       "category": "compliance",
       "tags": [
